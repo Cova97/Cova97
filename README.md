@@ -106,8 +106,12 @@ Me enfoco en entregar software **mantenible, escalable y orientado a resolver pr
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Cova97&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=1D6FB8&icon_color=1D6FB8&text_color=8B949E" alt="Estadísticas de GitHub" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cova97&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=1D6FB8&text_color=8B949E" alt="Lenguajes más usados" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Cova97&theme=transparent" alt="Estadísticas de GitHub" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Cova97&theme=transparent" alt="Lenguajes más usados" height="165">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Cova97&hide_border=true&background=00000000&ring=1D6FB8&fire=1D6FB8&currStreakLabel=1D6FB8&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=13315C&locale=es" alt="Racha de contribuciones" height="165">
 </p>
 
 <br>
