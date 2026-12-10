@@ -1,6 +1,6 @@
 <!-- Encabezado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,45:1D6FB8,100:7B2CBF&height=230&section=header&text=Aldo%20Cova%20Martínez&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=🦊%20Kitsune%20dev%20·%20en%20busca%20de%20la%20sabiduría,%20un%20commit%20a%20la%20vez&descSize=17&descAlignY=58&animation=fadeIn" alt="Aldo Cova Martínez" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,45:1D6FB8,100:7B2CBF&height=230&section=header&text=Aldo%20Cova%20Martínez&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Ingeniero%20en%20Sistemas%20Computacionales%20·%20Full%20Stack&descSize=17&descAlignY=58&animation=fadeIn" alt="Aldo Cova Martínez" width="100%">
 </p>
 
 <p align="center">
@@ -15,21 +15,19 @@
 
 <br>
 
-## 🦊 ¿Quién es Cova?
+## 👨‍💻 Sobre mí
 
-Soy ingeniero en sistemas egresado de la **Universidad Iberoamericana Puebla** y me gusta llevar un proyecto **de principio a fin**: pienso la arquitectura, elijo las herramientas que mejor se adaptan, desarrollo el backend y el frontend, y lo dejo corriendo en servidores locales o en la nube.
+Ingeniero en Sistemas Computacionales egresado de la **Universidad Iberoamericana Puebla**. Actualmente me dedico al desarrollo de soluciones a la medida, participando en **todo el ciclo de vida del proyecto**: definición de la arquitectura, selección de las herramientas más adecuadas, desarrollo de backend y frontend, y despliegue en servidores locales y en la nube.
 
-¿Por qué el kitsune? En la mitología japonesa es el zorro que **busca la sabiduría** y **cuida el bosque**. Así me gusta trabajar: siempre aprendiendo algo nuevo y cuidando que lo que construyo sea sólido, mantenible y dure.
+Mi objetivo es entregar software **eficiente, mantenible y escalable**, eligiendo en cada caso la tecnología que mejor responde a las necesidades del proyecto. Trabajo principalmente con **TypeScript (NestJS)** y **Python**, y actualmente estoy fortaleciendo mis conocimientos en **Docker, CI/CD y despliegues en la nube**.
 
 ```ts
-const cova = {
-  rol:          "Full Stack · Arquitectura · Deploys",
-  hoyUso:       ["TypeScript", "NestJS", "Python"],
-  aprendiendo:  ["Docker a fondo", "CI/CD", "Despliegues en servidores y nube"],
-  soundtrack:   ["Rock", "Metal", "Electrónica"] as const,
-  pasatiempo:   "Magic: The Gathering 🃏",
-  peliculas:    ["Ciencia ficción", "Terror", "Slashers", "Thriller psicológico"],
-  aventuras:    ["Escalar montañas ⛰️", "Parapente ✅", "Paracaídas ⏳", "Cascadas 🌊"],
+const perfil = {
+  rol:          "Ingeniero de Software · Full Stack",
+  enfoque:      ["Arquitectura de soluciones", "Backend y Frontend", "Despliegue en servidores y nube"],
+  stackActual:  ["TypeScript", "NestJS", "Python"],
+  aprendiendo:  ["Docker", "CI/CD", "Infraestructura en la nube"],
+  formacion:    "Ing. en Sistemas Computacionales · Ibero Puebla",
 };
 ```
 
@@ -121,7 +119,7 @@ const cova = {
 <p align="center">
   <b>¿Tienes un proyecto o una oportunidad en mente?</b><br>
   Escríbeme a <a href="mailto:acovamartinez@gmail.com">acovamartinez@gmail.com</a> o búscame en <a href="https://linkedin.com/in/aldo-cova-martinez-a09657185">LinkedIn</a>.<br>
-  <sub>Si es de Magic, también contesto. 🦊</sub>
+  <sub>Si es de Magic, también contesto. 🃏</sub>
 </p>
 
 <!-- Pie -->
